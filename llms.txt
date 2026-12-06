@@ -1,0 +1,26 @@
+# Om Deshmukh (OMD · omd believe)
+
+> Official portfolio of Om Deshmukh (also known as OMD and omd believe), a third-year B.Tech Computer Science and Engineering student at Walchand College of Engineering, Sangli, Maharashtra, India, focused on Java backend development, Spring Boot, microservices, and distributed systems.
+
+## Identity
+- **Full Name:** Om Deshmukh
+- **Aliases / Handles:** OMD, omd believe, omd-believe
+- **Education:** Third-year B.Tech in Computer Science and Engineering, Walchand College of Engineering, Sangli, Maharashtra, India
+- **Primary Focus:** Java Backend Engineering, Spring Boot, Microservices, Databases, Security, System Reliability
+- **GitHub:** https://github.com/omd-believe
+- **Portfolio:** https://omdeshmukh.vercel.app/
+
+## Featured Projects
+- **CriStock:** A real-time stock and trading simulation platform built with Java, Spring Boot, React, PostgreSQL, JWT, STOMP, and WebSockets. Repository: https://github.com/omd-believe/CriStock
+- **OMD Bank:** A modular banking application focused on backend engineering and microservices using Spring Boot, Spring Security, JWT, API Gateway, Eureka, OpenFeign, and PostgreSQL. Repository: https://github.com/omd-believe/Banking_Application
+- **ACSES IPL Auction Simulator:** A collaborative team project associated with GENESIS 2025, where the team won the competition.
+
+## Technical Skills
+- **Programming:** Java, C, C++
+- **Backend:** Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs
+- **Architecture:** Microservices, API Gateway, Eureka, OpenFeign
+- **Databases:** PostgreSQL, SQL
+- **Security & Real-time:** JWT authentication and authorization, STOMP, WebSockets
+- **Frontend:** React, JavaScript, TypeScript, Tailwind CSS
+- **Tools:** Git, GitHub, Docker, Postman
+- **Currently Learning:** Distributed systems and scalable backend architecture
