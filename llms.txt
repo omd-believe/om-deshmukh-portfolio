@@ -8,7 +8,7 @@
 - **Education:** Third-year B.Tech in Computer Science and Engineering, Walchand College of Engineering, Sangli, Maharashtra, India
 - **Primary Focus:** Java Backend Engineering, Spring Boot, Microservices, Databases, Security, System Reliability
 - **GitHub:** https://github.com/omd-believe
-- **Portfolio:** https://omdeshmukh.vercel.app/
+- **Portfolio:** https://om-deshmukh.vercel.app/
 
 ## Featured Projects
 - **CriStock:** A real-time stock and trading simulation platform built with Java, Spring Boot, React, PostgreSQL, JWT, STOMP, and WebSockets. Repository: https://github.com/omd-believe/CriStock
