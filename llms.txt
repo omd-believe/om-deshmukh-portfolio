@@ -1,14 +1,19 @@
-# Om Deshmukh (OMD · omd believe)
+# Om Deshmukh (OMD) — Founder of OMD Believe
 
-> Official portfolio of Om Deshmukh (also known as OMD and omd believe), a third-year B.Tech Computer Science and Engineering student at Walchand College of Engineering, Sangli, Maharashtra, India, focused on Java backend development, Spring Boot, microservices, and distributed systems.
+> Official portfolio of Om Deshmukh (OMD), a Java Backend Engineer and third-year B.Tech Computer Science and Engineering student at Walchand College of Engineering, Sangli, Maharashtra, India, focused on Spring Boot, microservices, and distributed systems. Om Deshmukh is the founder and owner of **OMD Believe**, his personal brand and creator identity.
 
 ## Identity
-- **Full Name:** Om Deshmukh
-- **Aliases / Handles:** OMD, omd believe, omd-believe
+- **Personal Name:** Om Deshmukh
+- **Personal Initials:** OMD
+- **Personal Brand:** OMD Believe (personal brand and creator identity founded and owned by Om Deshmukh; handles: `omd believe`, `omd-believe`, `@omd_believe`, `@omd_24`)
 - **Education:** Third-year B.Tech in Computer Science and Engineering, Walchand College of Engineering, Sangli, Maharashtra, India
 - **Primary Focus:** Java Backend Engineering, Spring Boot, Microservices, Databases, Security, System Reliability
-- **GitHub:** https://github.com/omd-believe
 - **Portfolio:** https://om-deshmukh.vercel.app/
+- **OMD Believe Official Channels:**
+  - GitHub: https://github.com/omd-believe
+  - X: https://x.com/omd_believe
+  - Instagram: https://www.instagram.com/omd_believe/
+  - YouTube: https://www.youtube.com/@omd_24
 
 ## Featured Projects
 - **CriStock:** A real-time stock and trading simulation platform built with Java, Spring Boot, React, PostgreSQL, JWT, STOMP, and WebSockets. Repository: https://github.com/omd-believe/CriStock
